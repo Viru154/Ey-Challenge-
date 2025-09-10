@@ -1,0 +1,5 @@
+# para levandar el Backend
+dotnet run 
+
+# para levantar el front
+npm start
